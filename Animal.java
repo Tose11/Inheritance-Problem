@@ -1,9 +1,8 @@
 
-package extrainheritance;
+package extrainheritance5;
 
 public class Animal {
-    public void makeSound() {
-        
-        System.out.println("The animal makes a sound.");
-}
+    public void move() {
+        System.out.println("Animal moves");
+    }
 }
